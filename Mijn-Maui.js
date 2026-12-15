@@ -8,4 +8,4 @@ if (!script || script.length < 1000) {
   throw new Error("Mijn Maui kon niet worden geladen.");
 }
 
-eval(script);
+eval("(async () => {\n" + script + "\n})()");
